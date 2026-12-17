@@ -1,15 +1,6 @@
-# Så här gör du en uppdatering:
-# 1. Ladda upp den nya MinecraftEkonomi.exe (samma filnamn varje gång) till ditt filutrymme.
-# 2. Ändra VERSION, NAMN, FIL och ANDRING-raderna nedan.
-# 3. Ladda upp den här filen (uppdatering.txt) på adressen som programmen tittar på.
-# Alla som kör programmet får då en popup och kan klicka Installera.
-#
-# VERSION måste vara högre än den som körs hos folk (t.ex. 5.4, 5.5, 6.0).
-# SHA256 är valfri men rekommenderad (jag räknar ut den åt dig för varje ny version).
-
-VERSION=5.4
-NAMN=Skriv uppdateringens namn här
-FIL=https://github.com/DITTNAMN/minecraftekonomi/releases/latest/download/MinecraftEkonomi.exe
+# Uppdateringsfil för Minecraft Ekonomi
+# Just nu är den satt till den version alla redan har, så ingen får någon popup.
+VERSION=1.0
+NAMN=Ingen ny uppdatering
+FIL=https://github.com/Luddlov/minecraftekonomi/releases/latest/download/MinecraftEkonomi.exe
 SHA256=
-ANDRING=Det här är en ny funktion
-ANDRING=Det här är en buggfix
