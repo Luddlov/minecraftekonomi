@@ -1,6 +1,7 @@
 # Uppdateringsfil för Minecraft Ekonomi
-# Just nu är den satt till den version alla redan har, så ingen får någon popup.
-VERSION=1.0
-NAMN=Ingen ny uppdatering
+VERSION=5.4
+NAMN=Kommande i snabbregistreringen
 FIL=https://github.com/Luddlov/minecraftekonomi/releases/latest/download/MinecraftEkonomi.exe
-SHA256=
+SHA256=6213e184f79e42f3bb86014ca457fc5705ba775aad54bf0468d45a1d8829a89c
+ANDRING=Snabbregistreringen har fått en ruta "Kommande". Kryssa i den (eller tryck K), välj datum och spara, så hamnar posten som en gul kommande inkomst eller utgift.
+ANDRING=Kommande poster räknas inte in i saldot förrän du accepterar dem.
