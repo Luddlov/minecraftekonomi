@@ -1,7 +1,7 @@
 # Uppdateringsfil för Minecraft Ekonomi
-VERSION=5.4
-NAMN=Kommande i snabbregistreringen
+VERSION=5.5
+NAMN=Zooma i grafen och budget
 FIL=https://github.com/Luddlov/minecraftekonomi/releases/latest/download/MinecraftEkonomi.exe
-SHA256=6213e184f79e42f3bb86014ca457fc5705ba775aad54bf0468d45a1d8829a89c
-ANDRING=Snabbregistreringen har fått en ruta "Kommande". Kryssa i den (eller tryck K), välj datum och spara, så hamnar posten som en gul kommande inkomst eller utgift.
-ANDRING=Kommande poster räknas inte in i saldot förrän du accepterar dem.
+SHA256=6f6acc31d216b2bdf14c32071fe432f89d84bfa7c0c7b5ee5ac2f07cf2768310
+ANDRING=Grafen i översikten går att zooma. Använd knapparna + och −, mushjulet (klicka på grafen först) eller dra för att flytta. Y-zoom gör att upp och ner syns tydligt även när du har massor av diamanter.
+ANDRING=Ny budget: sätt en gräns per månad eller vecka för varje konto. Stapeln visar hur mycket du använt, kommande utgifter i gult och vad som är kvar.
