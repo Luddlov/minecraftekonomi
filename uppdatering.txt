@@ -1,7 +1,10 @@
 # Uppdateringsfil för Minecraft Ekonomi
-VERSION=5.6
-NAMN=Snygg mode och anteckningar
+VERSION=6.1
+NAMN=Business Center online och kalkylator
 FIL=https://github.com/Luddlov/minecraftekonomi/releases/latest/download/MinecraftEkonomi.exe
-SHA256=70dda432c6b020b0ec7a16edfe79366b99b0b601c7c5188a563e9e1828719195
-ANDRING=Ny inställning "Snygg mode" (Inställningar): ikoner överallt, rundade kort med skuggor, pillformade flikar, proffsig rubrikremsa och diagram med färgfyllning. Den är avstängd tills du själv slår på den.
-ANDRING=Ny flik "Anteckningar" på varje konto. Allt du skriver sparas automatiskt, och första raden syns på kontokortet.
+SHA256=cb1412711cfe79d5f45ee9cc0760f11cb13640a944cf696b4806e6182544d15d
+ANDRING=Business Center är här! Samt en helt ny kalkulator!
+ANDRING=Nytt: Minecraft Ekonomi Business Center, ett gemensamt konto som flera kan sköta, med behörigheterna Admin, Redigerare och Läsbehörighet.
+ANDRING=Gå med var du än är genom att skriva namnet och koden från din inbjudan.
+ANDRING=Ändringar synkas automatiskt via internet.
+ANDRING=Liten kalkylator som pop-up (Ctrl+Alt+K, går att ändra i Inställningar) på valfri skärm.
